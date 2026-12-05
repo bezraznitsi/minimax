@@ -118,7 +118,7 @@ $$
 
 | Элемент | Soft DP | Soft Hopfield | Transformer |
 |---|---|---|---|
-| Базовая функция | $\mathrm{LSE}_{\min}$, $\mathrm{LSE}_{\max}$ | Энергия $E(\xi)$ через LSE | Логиты $Q K^\top / \sqrt{d}$ |
+| Базовая функция | $`\mathrm{LSE}_{\min}, \mathrm{LSE}_{\max}`$ | Энергия $E(\xi)$ через LSE | Логиты $Q K^\top / \sqrt{d}$ |
 | Веса агрегации | Мягкая политика $\mathrm{softmax}$ | Веса паттернов $\mathrm{softmax}(\beta X^\top \xi)$ | Матрица внимания $A$ |
 | Один шаг обновления | Оператор $\mathcal{T}_\beta$ | Шаг релаксации $\xi \mapsto \xi^{\mathrm{new}}$ | Слой Attention + Residual + FFN |
 | Число шагов $L$ | Число итераций $L$ | Число шагов релаксации | Число weight-tied слоёв |
